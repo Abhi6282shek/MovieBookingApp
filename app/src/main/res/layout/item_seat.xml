@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:padding="@dimen/seat_margin">
+
+    <TextView
+        android:id="@+id/txtSeatNumber"
+        android:layout_width="@dimen/seat_size"
+        android:layout_height="@dimen/seat_size"
+        android:background="@drawable/bg_seat_available"
+        android:gravity="center"
+        android:textColor="@color/text_primary"
+        android:textSize="9sp"
+        android:text="A1" />
+
+</FrameLayout>

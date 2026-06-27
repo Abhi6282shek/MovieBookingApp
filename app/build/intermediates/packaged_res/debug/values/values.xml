@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#E50914</color>
+    <color name="background">#121212</color>
+    <color name="gold">#FFCC00</color>
+    <color name="green_success">#34C759</color>
+    <color name="input_background">#2C2C2E</color>
+    <color name="primary">#E50914</color>
+    <color name="primary_variant">#B20710</color>
+    <color name="seat_available">#48484A</color>
+    <color name="seat_available_border">#8E8E93</color>
+    <color name="seat_booked">#2C2C2E</color>
+    <color name="seat_selected">#E50914</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="surface_variant">#2C2C2E</color>
+    <color name="text_hint">#636366</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="cast_image_size">70dp</dimen>
+    <dimen name="corner_radius_large">18dp</dimen>
+    <dimen name="corner_radius_medium">12dp</dimen>
+    <dimen name="corner_radius_small">6dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_xlarge">32dp</dimen>
+    <dimen name="margin_xsmall">4dp</dimen>
+    <dimen name="movie_detail_poster_height">380dp</dimen>
+    <dimen name="movie_item_height">220dp</dimen>
+    <dimen name="movie_item_width">150dp</dimen>
+    <dimen name="search_bar_height">50dp</dimen>
+    <dimen name="seat_margin">4dp</dimen>
+    <dimen name="seat_size">32dp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_heading">24sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_title">18sp</dimen>
+    <string name="already_have_account">Already have an account? Log in.</string>
+    <string name="app_name">CinePass</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="book_now">Book Tickets</string>
+    <string name="booking_history">My Booking History</string>
+    <string name="booking_id_label">Booking ID</string>
+    <string name="booking_success">Booking Confirmed!</string>
+    <string name="cast_title">Cast &amp; Crew</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="date_label">Date</string>
+    <string name="dont_have_account">New to CinePass? Sign up now.</string>
+    <string name="download_ticket">Download Ticket</string>
+    <string name="email_hint">Email Address</string>
+    <string name="err_invalid_email">Please enter a valid email address.</string>
+    <string name="err_login_failed">Login failed. Check credentials.</string>
+    <string name="err_name_empty">Name cannot be empty.</string>
+    <string name="err_password_match">Passwords do not match.</string>
+    <string name="err_password_short">Password must be at least 6 characters.</string>
+    <string name="err_registration_failed">Registration failed. Try again.</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="gcm_defaultSenderId" translatable="false">123456789012</string>
+    <string name="google_api_key" translatable="false">dummy_api_key_for_compilation_only</string>
+    <string name="google_app_id" translatable="false">1:123456789012:android:0123456789abcdef</string>
+    <string name="google_crash_reporting_api_key" translatable="false">dummy_api_key_for_compilation_only</string>
+    <string name="google_storage_bucket" translatable="false">dummy-project.appspot.com</string>
+    <string name="legend_available">Available</string>
+    <string name="legend_booked">Booked</string>
+    <string name="legend_selected">Selected</string>
+    <string name="login_btn">Log In</string>
+    <string name="login_title">Log In</string>
+    <string name="logout">Log Out</string>
+    <string name="movie_label">Movie</string>
+    <string name="name_hint">Full Name</string>
+    <string name="no_bookings_yet">You haven\'t booked any tickets yet.</string>
+    <string name="now_showing">Now Showing</string>
+    <string name="password_hint">Password</string>
+    <string name="pay_now">Proceed to Pay</string>
+    <string name="pay_with_gpay">Google Pay</string>
+    <string name="pay_with_paytm">Paytm</string>
+    <string name="pay_with_phonepe">PhonePe</string>
+    <string name="pay_with_upi">Generic UPI App</string>
+    <string name="payment_title">Payment Checkout</string>
+    <string name="price_per_ticket">Price per Ticket</string>
+    <string name="profile_title">My Profile</string>
+    <string name="project_id" translatable="false">dummy-project</string>
+    <string name="quantity_label">Tickets Count</string>
+    <string name="register_btn">Register</string>
+    <string name="register_title">Register</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="screen_this_way">SCREEN THIS WAY</string>
+    <string name="search_hint">Search movies, genres...</string>
+    <string name="seats_label">Selected Seats</string>
+    <string name="select_seats">Select Seats</string>
+    <string name="select_upi_app">Select UPI Payment App</string>
+    <string name="selected_seats_label">Seats: </string>
+    <string name="subtotal">Subtotal</string>
+    <string name="synopsis_title">Synopsis</string>
+    <string name="tax_fees">Taxes &amp; Fees (18%)</string>
+    <string name="ticket_summary">Ticket Summary</string>
+    <string name="time_label">Time</string>
+    <string name="total_amount_label">Total: </string>
+    <string name="total_payable">Total Payable</string>
+    <string name="trending">Trending</string>
+    <string name="watch_trailer">Watch Trailer</string>
+    <style name="Theme.MovieBookingApp" parent="Theme.MaterialComponents.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/primary_variant</item>
+        <item name="colorOnSecondary">@color/text_primary</item>
+
+        
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+</resources>

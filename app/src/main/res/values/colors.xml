@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors -->
+    <color name="primary">#E50914</color>
+    <color name="primary_variant">#B20710</color>
+    <color name="accent">#E50914</color>
+
+    <!-- Theme backgrounds -->
+    <color name="background">#121212</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="surface_variant">#2C2C2E</color>
+    <color name="input_background">#2C2C2E</color>
+
+    <!-- Typography colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_hint">#636366</color>
+
+    <!-- UI State Colors -->
+    <color name="gold">#FFCC00</color>
+    <color name="green_success">#34C759</color>
+    
+    <!-- Seat status colors -->
+    <color name="seat_available">#48484A</color>
+    <color name="seat_available_border">#8E8E93</color>
+    <color name="seat_selected">#E50914</color>
+    <color name="seat_booked">#2C2C2E</color>
+</resources>

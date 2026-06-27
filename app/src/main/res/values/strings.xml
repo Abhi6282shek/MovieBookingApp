@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CinePass</string>
+    
+    <!-- Login & Register -->
+    <string name="login_title">Log In</string>
+    <string name="register_title">Register</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="name_hint">Full Name</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_btn">Log In</string>
+    <string name="register_btn">Register</string>
+    <string name="dont_have_account">New to CinePass? Sign up now.</string>
+    <string name="already_have_account">Already have an account? Log in.</string>
+    
+    <!-- Error Messages -->
+    <string name="err_invalid_email">Please enter a valid email address.</string>
+    <string name="err_password_short">Password must be at least 6 characters.</string>
+    <string name="err_password_match">Passwords do not match.</string>
+    <string name="err_name_empty">Name cannot be empty.</string>
+    <string name="err_login_failed">Login failed. Check credentials.</string>
+    <string name="err_registration_failed">Registration failed. Try again.</string>
+    
+    <!-- Home Screen -->
+    <string name="search_hint">Search movies, genres...</string>
+    <string name="now_showing">Now Showing</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="trending">Trending</string>
+    
+    <!-- Movie Details -->
+    <string name="synopsis_title">Synopsis</string>
+    <string name="cast_title">Cast &amp; Crew</string>
+    <string name="watch_trailer">Watch Trailer</string>
+    <string name="book_now">Book Tickets</string>
+    
+    <!-- Seat Selection -->
+    <string name="select_seats">Select Seats</string>
+    <string name="screen_this_way">SCREEN THIS WAY</string>
+    <string name="legend_available">Available</string>
+    <string name="legend_selected">Selected</string>
+    <string name="legend_booked">Booked</string>
+    <string name="selected_seats_label">Seats: </string>
+    <string name="total_amount_label">Total: </string>
+    <string name="pay_now">Proceed to Pay</string>
+    
+    <!-- Payment -->
+    <string name="payment_title">Payment Checkout</string>
+    <string name="ticket_summary">Ticket Summary</string>
+    <string name="movie_label">Movie</string>
+    <string name="seats_label">Selected Seats</string>
+    <string name="quantity_label">Tickets Count</string>
+    <string name="price_per_ticket">Price per Ticket</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="tax_fees">Taxes &amp; Fees (18%)</string>
+    <string name="total_payable">Total Payable</string>
+    <string name="select_upi_app">Select UPI Payment App</string>
+    <string name="pay_with_gpay">Google Pay</string>
+    <string name="pay_with_phonepe">PhonePe</string>
+    <string name="pay_with_paytm">Paytm</string>
+    <string name="pay_with_upi">Generic UPI App</string>
+    
+    <!-- Success Screen -->
+    <string name="booking_success">Booking Confirmed!</string>
+    <string name="booking_id_label">Booking ID</string>
+    <string name="date_label">Date</string>
+    <string name="time_label">Time</string>
+    <string name="download_ticket">Download Ticket</string>
+    <string name="back_to_home">Back to Home</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="logout">Log Out</string>
+    <string name="booking_history">My Booking History</string>
+    <string name="no_bookings_yet">You haven\'t booked any tickets yet.</string>
+</resources>

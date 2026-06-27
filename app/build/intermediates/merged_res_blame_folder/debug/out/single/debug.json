@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_item_seat.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/item_seat.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_movie_detail.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_movie_detail.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_login.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_gradient.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_booking_success.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_booking_success.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_ic_gpay.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/ic_gpay.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_ic_paytm.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/ic_paytm.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_payment.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_item_movie.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/item_movie.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_seat_booked.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_seat_booked.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_seat_selection.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_seat_selection.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_seat_available.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_seat_available.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_seat_selected.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_seat_selected.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_gradient_detail.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_gradient_detail.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_edit_text.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_edit_text.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_ic_logo.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_profile.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_card.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_splash.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_bg_button.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/bg_button.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/layout_activity_register.xml.flat",
+        "source": "com.moviebooking.app-main-39:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.moviebooking.app-merged_res-37:/drawable_ic_phonepe.xml.flat",
+        "source": "com.moviebooking.app-main-39:/drawable/ic_phonepe.xml"
+    }
+]
